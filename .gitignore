@@ -1,0 +1,13 @@
+# Terraform: estado y variables con secretos NO se suben
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+.terraform.lock.hcl.bak
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
