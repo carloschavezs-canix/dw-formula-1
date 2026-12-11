@@ -1,0 +1,9 @@
+# 1. Copia este archivo y nombralo terraform.tfvars (en la misma carpeta).
+# 2. Cambia los valores por los tuyos.
+# terraform.tfvars esta en .gitignore: la contrasena nunca llega a GitHub.
+sufijo             = "ale2026"
+location           = "brazilsouth"
+adf_location       = "eastus"
+sql_admin_login    = "tu_usuario"
+sql_admin_password = "CambiaEsto#2026"
+client_ip          = "200.87.0.10"

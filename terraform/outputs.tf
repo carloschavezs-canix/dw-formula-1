@@ -1,0 +1,19 @@
+output "resource_group" {
+  value = azurerm_resource_group.rg.name
+}
+
+output "storage_account" {
+  value = azurerm_storage_account.raw.name
+}
+
+output "sql_server" {
+  value = azurerm_mssql_server.sql_server.fully_qualified_domain_name
+}
+
+output "sql_database" {
+  value = azurerm_mssql_database.dw.name
+}
+
+output "data_factory" {
+  value = azurerm_data_factory.adf.name
+}
